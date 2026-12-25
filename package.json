@@ -28,10 +28,10 @@
     "clean": "rm -rf node_modules bun.lock dist .vite && echo 'Cleaned. Run bun install to reinstall.'"
   },
   "dependencies": {
-    "@hono/zod-validator": "^0.9.1",
+    "@hono/zod-validator": "^0.9.2",
     "chart.js": "^4.6.3",
     "consola": "^3.4.2",
-    "hono": "^4.13.27",
+    "hono": "^4.13.28",
     "html-to-image": "^1.11.13",
     "react": "^19.3.1",
     "react-chartjs-2": "^5.3.1",
